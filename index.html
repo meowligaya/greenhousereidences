@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green House Residences</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #30383b; /* Dark gray secondary */
+            color: #E0E0E0; /* Light gray text */
+        }
+        .navbar {
+            background-color: #c0e851 !important; /* Bright green navbar */
+        }
+        .navbar-brand, .nav-link {
+            color: #30383b !important; /* Dark gray text */
+        }
+        .navbar-brand:hover, .nav-link:hover {
+            color: #ffffff !important; /* White on hover */
+        }
+        .hero {
+            background: linear-gradient(135deg, #c0e851, #30383b);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .section {
+            padding: 50px 0;
+            background-color: #40484b; /* Lighter gray sections */
+            border-bottom: 2px solid #c0e851;
+        }
+        .card {
+            background-color: #40484b;
+            border: 2px solid #c0e851;
+            color: #E0E0E0;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(192, 232, 81, 0.3);
+        }
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+        .btn-custom {
+            background-color: #c0e851;
+            color: #30383b;
+            border: none;
+        }
+        .btn-custom:hover {
+            background-color: #a8d645;
+            color: #30383b;
+        }
+        footer {
+            background-color: #c0e851;
+            color: #30383b;
+            text-align: center;
+            padding: 20px;
+        }
+        /* Custom animations */
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+        .bounce {
+            animation: bounce 1s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        .testimonial {
+            font-style: italic;
+            text-align: center;
+        }
+        .testimonial-author {
+            text-align: right;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Green House Residences</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#houses">Houses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reviews">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="hero">
+                    <h1>Welcome to Green House Residences</h1>
+                    <p>Discover eco-friendly living in our vibrant green homes.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="hero">
+                    <h1>Eco-Friendly Living</h1>
+                    <p>Sustainable homes for a greener future.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="hero">
+                    <h1>Sustainable Homes</h1>
+                    <p>Built with nature in mind.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section fade-in">
+        <div class="container">
+            <h2 class="text-center mb-4" style="color: #c0e851;">About Green House Residences</h2>
+            <p class="text-center">Green House Residences is a pioneering community dedicated to sustainable and eco-friendly living. Our homes are designed with the environment in mind, incorporating renewable energy sources, green building materials, and innovative technologies to minimize carbon footprints. Whether you're a family seeking a spacious villa or a single professional looking for a compact haven, we offer a range of residences that blend modern comfort with nature's harmony. Join us in building a greener future, one home at a time.</p>
+        </div>
+    </section>
+
+    <!-- Houses Section -->
+    <section id="houses" class="section">
+        <div class="container">
+            <h2 class="text-center mb-4" style="color: #c0e851;">Our Houses</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="images/apex.jpg" class="card-img-top" alt="The Apex">
+                        <div class="card-body">
+                            <h5 class="card-title">The Apex</h5>
+                            <p class="card-text">A modern 3-bedroom, 2-bathroom home with a 2-car garage, featuring a rooftop solar panel system and a 130 sqm floor area on a 160 sqm lot.</p>
+                            <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#modal1">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="images/cyrine.jpg" class="card-img-top" alt="The Cyrine">
+                        <div class="card-body">
+                            <h5 class="card-title">The Cyrine</h5>
+                            <p class="card-text">A compact 2-bedroom, 2-bathroom residence with a 1-car garage, designed for natural airflow and efficient living on a 95 sqm floor area and 120 sqm lot.</p>
+                            <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#modal2">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="images/lumen.jpg" class="card-img-top" alt="The Lumen">
+                        <div class="card-body">
+                            <h5 class="card-title">The Lumen</h5>
+                            <p class="card-text">A smart 2-bedroom, 2-bathroom home featuring energy-efficient design and modern lighting within a 90 sqm floor area on a 110 sqm lot.</p>
+                            <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#modal3">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="images/summit.jpg" class="card-img-top" alt="The Summit">
+                        <div class="card-body">
+                            <h5 class="card-title">The Summit</h5>
+                            <p class="card-text">A premium 5-bedroom, 4-bathroom villa with a 2-car garage, offering sustainable luxury across a 180 sqm floor area on a 200 sqm lot.</p>
+                            <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#modal4">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="images/swang.jpg" class="card-img-top" alt="The Swang">
+                        <div class="card-body">
+                            <h5 class="card-title">The Swang</h5>
+                            <p class="card-text">MA spacious 4-bedroom, 3-bathroom home with a balcony and open-plan layout, offering 150 sqm of floor area on a 180 sqm lot.</p>
+                            <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#modal5">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="images/terra.jpg" class="card-img-top" alt="The Terra">
+                        <div class="card-body">
+                            <h5 class="card-title">The Terra</h5>
+                            <p class="card-text">A stylish 3-bedroom, 2-bathroom house with a carport and vertical garden façade, built on a 150 sqm lot with 125 sqm of living space.</p>
+                            <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#modal6">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section">
+        <div class="container">
+            <h2 class="text-center mb-4" style="color: #c0e851;">Customer Reviews</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <p class="testimonial">"Living in the Apex has been a dream! The solar panels save us so much on energy bills, and the garden is perfect for our kids."</p>
+                            <p class="testimonial-author">- Joy Siocon</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <p class="testimonial">"The Cyrine is cozy and efficient. I love the rooftop terrace for stargazing. Highly recommend for eco-conscious living!"</p>
+                            <p class="testimonial-author">- Carl Alfred Chan</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <p class="testimonial">"The Terra exceeded our expectations. The green roof and rainwater system make us feel like we're part of nature."</p>
+                            <p class="testimonial-author">- Ligaya Reyes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="text-center mb-4" style="color: #c0e851;">Contact Us</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Contact Details</h5>
+                    <p><strong>Address:</strong> 123 Balanga City, Bataan</p>
+                    <p><strong>Phone:</strong> (111) 123-4567</p>
+                    <p><strong>Email:</strong> greenhouse@gmail.com</p>
+                    <p><strong>Facebook:</strong> facebook.com/greenhouse</p>
+                    <p><strong>Office Hours:</strong> Monday to Friday, 9 AM - 6 PM</p>
+                </div>
+                <div class="col-md-6">
+                    <h5>Send us a Message</h5>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="3" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-custom">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals for House Details -->
+    <div class="modal fade" id="modal1" tabindex="-1" aria-labelledby="modal1Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content" style="background-color: #40484b; color: #E0E0E0;">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modal1Label">The Apex</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A modern 3-bedroom, 2-bathroom home with a 2-car garage and rooftop solar panels, offering smart energy efficiency and contemporary comfort. Price: Php 17,600,000.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-custom" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="modal2Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content" style="background-color: #40484b; color: #E0E0E0;">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modal1Label">The Cyrine</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A compact 2-bedroom, 2-bathroom residence with a 1-car garage, designed for natural airflow, minimalist elegance, and sustainable living. Price: Php 13,750,000.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-custom" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modal3" tabindex="-1" aria-labelledby="modal3Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content" style="background-color: #40484b; color: #E0E0E0;">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modal1Label">The Lumen</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A smart 2-bedroom, 2-bathroom home featuring energy-efficient systems, modern lighting, and cozy interiors ideal for green urban living. Price: Php 14,850,000.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-custom" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modal4" tabindex="-1" aria-labelledby="modal4Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content" style="background-color: #40484b; color: #E0E0E0;">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modal1Label">The Summit</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A premium 5-bedroom, 4-bathroom villa with a 2-car garage, advanced solar panel systems, a lush garden, and eco-friendly interiors. Price: Php 27,500,000.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-custom" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modal5" tabindex="-1" aria-labelledby="modal5Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content" style="background-color: #40484b; color: #E0E0E0;">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modal1Label">The Swang</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A spacious 4-bedroom, 3-bathroom home with a balcony and open-plan layout, featuring eco-friendly materials and a family-focused design. Price: Php 20,900,000.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-custom" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modal6" tabindex="-1" aria-labelledby="modal6Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content" style="background-color: #40484b; color: #E0E0E0;">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modal1Label">The Terra</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>A stylish 3-bedroom, 2-bathroom house with a carport and vertical garden façade, blending modern aesthetics with an eco roof for natural cooling. Price: Php 18,700,000.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-custom" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Green House Residences. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Custom JS for interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            // Form validation and submission
+            const contactForm = document.getElementById('contactForm');
+            contactForm.addEventListener('submit', function(event) {
+                event.preventDefault();
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const message = document.getElementById('message').value;
+                if (name && email && message) {
+                    alert('Thank you for your message, ' + name + '! We will get back to you soon.');
+                    contactForm.reset();
+                } else {
+                    alert('Please fill in all fields.');
+                }
+            });
+
+            // Add bounce animation to navbar brand on load
+            const brand = document.querySelector('.navbar-brand');
+            brand.classList.add('bounce');
+
+            // Smooth scrolling for nav links
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    target.scrollIntoView({ behavior: 'smooth' });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
